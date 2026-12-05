@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Mo.Co Construction — Design System Tokens
+   Palette: Luxury Charcoal-Black, Warm Ivory, Muted Architectural Gold
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-obsidian: #0e0f11;
+  --bg-charcoal: #15171a;
+  --bg-charcoal-elevated: #1c1f24;
+  --bg-ivory: #f6f3ec;
+  --bg-ivory-muted: #ede8dd;
+  --bg-ivory-card: #faf8f3;
+
+  /* Text Hierarchy (WCAG AA+ Verified Contrast) */
+  --text-on-dark: #f6f3ec;
+  --text-on-dark-muted: #b3afa6;
+  --text-on-dark-subtle: #88847b;
+
+  --text-on-light: #141518;
+  --text-on-light-muted: #4e4c46;
+  --text-on-light-subtle: #6e6b63;
+
+  /* Architectural Gold Accents */
+  --gold-primary: #c49b55;
+  --gold-hover: #d4ad6a;
+  --gold-active: #a9823f;
+  --gold-on-light: #7c5c22; /* >= 5.2:1 contrast on ivory */
+  --gold-tint-dark: rgba(196, 155, 85, 0.12);
+  --gold-tint-light: rgba(124, 92, 34, 0.08);
+
+  /* Structural Borders & Hairline Grid Rules */
+  --border-dark: rgba(246, 243, 236, 0.14);
+  --border-dark-strong: rgba(246, 243, 236, 0.28);
+  --border-light: rgba(20, 21, 24, 0.14);
+  --border-light-strong: rgba(20, 21, 24, 0.28);
+  --border-gold: rgba(196, 155, 85, 0.45);
+
+  /* Semantic Feedback */
+  --status-success-bg: rgba(34, 117, 74, 0.12);
+  --status-success-border: #2b8a57;
+  --status-success-text-dark: #7de0a8;
+  --status-success-text-light: #185e38;
+
+  --status-error-bg: rgba(185, 56, 56, 0.12);
+  --status-error-border: #c94a4a;
+  --status-error-text-dark: #f59b9b;
+  --status-error-text-light: #992626;
+
+  --status-info-bg: rgba(196, 155, 85, 0.12);
+  --status-info-border: #c49b55;
+
+  /* Typography */
+  --font-arabic: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  --font-latin: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-sans: var(--font-arabic);
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: clamp(1.45rem, 2vw, 1.75rem);
+  --text-3xl: clamp(1.85rem, 3vw, 2.5rem);
+  --text-4xl: clamp(2.25rem, 4.4vw, 3.6rem);
+
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4rem, 7vw, 6.5rem);
+  --nav-height: 76px;
+
+  /* Precision Geometry (Architectural, minimal rounding) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 520ms;
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-floating: 50;
+}
+
+[lang='en'] {
+  --font-sans: var(--font-latin);
+}
+
+[lang='ar'] {
+  --font-sans: var(--font-arabic);
+}
