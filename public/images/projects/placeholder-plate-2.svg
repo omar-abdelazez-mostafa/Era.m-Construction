@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#15171A" />
+  <g stroke="#F6F3EC" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800" />
+    <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600" />
+  </g>
+  <rect x="48" y="48" width="704" height="504" stroke="#C49B55" stroke-opacity="0.35" stroke-width="1" />
+  <!-- Structural Slab & Column Grid Plan -->
+  <g stroke="#F6F3EC" stroke-opacity="0.4" stroke-width="1.4">
+    <rect x="160" y="140" width="480" height="310" />
+    <line x1="320" y1="120" x2="320" y2="470" stroke-dasharray="6 4" />
+    <line x1="480" y1="120" x2="480" y2="470" stroke-dasharray="6 4" />
+    <line x1="140" y1="295" x2="660" y2="295" stroke-dasharray="6 4" />
+  </g>
+  <g fill="#C49B55" fill-opacity="0.85">
+    <rect x="152" y="132" width="16" height="16" />
+    <rect x="312" y="132" width="16" height="16" />
+    <rect x="472" y="132" width="16" height="16" />
+    <rect x="632" y="132" width="16" height="16" />
+    <rect x="152" y="287" width="16" height="16" />
+    <rect x="312" y="287" width="16" height="16" />
+    <rect x="472" y="287" width="16" height="16" />
+    <rect x="632" y="287" width="16" height="16" />
+    <rect x="152" y="442" width="16" height="16" />
+    <rect x="312" y="442" width="16" height="16" />
+    <rect x="472" y="442" width="16" height="16" />
+    <rect x="632" y="442" width="16" height="16" />
+  </g>
+  <text x="72" y="88" fill="#C49B55" font-family="monospace" font-size="13" letter-spacing="2">PORTFOLIO PLATE 02 // STRUCTURAL DESIGN</text>
+  <text x="72" y="522" fill="#B3AFA6" font-family="monospace" font-size="12" letter-spacing="1.5">REPLACEABLE ASSET SLOT — 4:3 ASPECT RATIO (public/images/projects/)</text>
+</svg>

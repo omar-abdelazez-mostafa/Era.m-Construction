@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#15171A" />
+  <g stroke="#F6F3EC" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800" />
+    <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600M600 0V600M700 0V600" />
+  </g>
+  <rect x="48" y="48" width="704" height="504" stroke="#C49B55" stroke-opacity="0.35" stroke-width="1" />
+  <!-- Isometric BIM Coordination Wireframe -->
+  <g stroke="#F6F3EC" stroke-opacity="0.45" stroke-width="1.5">
+    <polygon points="400,130 590,220 400,310 210,220" />
+    <polygon points="400,210 590,300 400,390 210,300" />
+    <polygon points="400,290 590,380 400,470 210,380" />
+    <line x1="210" y1="220" x2="210" y2="380" />
+    <line x1="590" y1="220" x2="590" y2="380" />
+    <line x1="400" y1="310" x2="400" y2="470" />
+  </g>
+  <g stroke="#C49B55" stroke-width="1.6">
+    <line x1="400" y1="130" x2="400" y2="290" stroke-dasharray="5 4" />
+    <circle cx="400" cy="210" r="6" fill="#15171A" />
+    <circle cx="495" cy="255" r="5" fill="#C49B55" />
+    <circle cx="305" cy="345" r="5" fill="#C49B55" />
+  </g>
+  <text x="72" y="88" fill="#C49B55" font-family="monospace" font-size="13" letter-spacing="2">PORTFOLIO PLATE 03 // BIM &amp; SHOP DRAWINGS</text>
+  <text x="72" y="522" fill="#B3AFA6" font-family="monospace" font-size="12" letter-spacing="1.5">REPLACEABLE ASSET SLOT — 4:3 ASPECT RATIO (public/images/projects/)</text>
+</svg>
