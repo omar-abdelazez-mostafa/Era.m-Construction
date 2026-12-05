@@ -1,0 +1,112 @@
+.mc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border-radius: var(--radius-xs);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    transform var(--duration-fast) ease;
+}
+
+.mc-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.mc-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mc-btn--sm {
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  font-size: var(--text-sm);
+}
+
+.mc-btn--md {
+  min-height: 46px;
+  padding: 0.72rem 1.45rem;
+  font-size: var(--text-sm);
+}
+
+.mc-btn--lg {
+  min-height: 52px;
+  padding: 0.85rem 1.85rem;
+  font-size: var(--text-base);
+}
+
+.mc-btn--full {
+  width: 100%;
+}
+
+/* Primary Architectural Gold CTA */
+.mc-btn--primary {
+  background-color: var(--gold-primary);
+  color: var(--bg-obsidian);
+  border-color: var(--gold-primary);
+}
+
+.mc-btn--primary:hover:not(:disabled) {
+  background-color: var(--gold-hover);
+  border-color: var(--gold-hover);
+}
+
+.mc-btn--primary:active:not(:disabled) {
+  background-color: var(--gold-active);
+}
+
+/* Secondary Outline on Dark Surface */
+.mc-btn--secondary-dark {
+  background-color: transparent;
+  color: var(--text-on-dark);
+  border-color: var(--border-dark-strong);
+}
+
+.mc-btn--secondary-dark:hover:not(:disabled) {
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+  background-color: var(--gold-tint-dark);
+}
+
+/* Secondary Outline on Light Ivory Surface */
+.mc-btn--secondary-light {
+  background-color: transparent;
+  color: var(--text-on-light);
+  border-color: var(--border-light-strong);
+}
+
+.mc-btn--secondary-light:hover:not(:disabled) {
+  border-color: var(--gold-on-light);
+  color: var(--gold-on-light);
+  background-color: var(--gold-tint-light);
+}
+
+/* Ghost Variants */
+.mc-btn--ghost-dark {
+  background-color: transparent;
+  color: var(--gold-primary);
+  padding-inline: 0.25rem;
+}
+
+.mc-btn--ghost-dark:hover:not(:disabled) {
+  color: var(--gold-hover);
+}
+
+.mc-btn--ghost-light {
+  background-color: transparent;
+  color: var(--gold-on-light);
+  padding-inline: 0.25rem;
+}
+
+.mc-btn--ghost-light:hover:not(:disabled) {
+  color: var(--text-on-light);
+}

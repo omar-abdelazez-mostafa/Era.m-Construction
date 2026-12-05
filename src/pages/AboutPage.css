@@ -1,0 +1,249 @@
+/* ==========================================================================
+   Shared Sub-Page Hero & AboutPage Styles
+   ========================================================================== */
+
+.page-hero {
+  padding-block: clamp(3.25rem, 6vw, 5rem);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.page-hero__inner {
+  max-width: 52rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.page-hero__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.page-hero__rule {
+  width: 28px;
+  height: 1px;
+  background-color: var(--gold-primary);
+}
+
+.page-hero__eyebrow {
+  color: var(--gold-primary);
+}
+
+.page-hero__title {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  line-height: 1.25;
+}
+
+.page-hero__lead {
+  font-size: var(--text-lg);
+  color: var(--text-on-dark-muted);
+  line-height: 1.75;
+}
+
+/* Mission & Vision */
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.mission-card {
+  height: 100%;
+  padding: clamp(1.75rem, 3vw, 2.25rem);
+  background-color: var(--bg-ivory-card);
+  border: 1px solid var(--border-light);
+  border-inline-start: 3px solid var(--gold-on-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.mission-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.mission-card__icon {
+  color: var(--gold-on-light);
+  flex-shrink: 0;
+}
+
+.mission-card__title {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--text-on-light);
+}
+
+.mission-card__text {
+  font-size: var(--text-base);
+  color: var(--text-on-light-muted);
+  line-height: 1.8;
+}
+
+/* Consultant Background */
+.about-bg__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.about-bg__visual {
+  border: 1px solid var(--border-dark-strong);
+  overflow: hidden;
+  background-color: var(--bg-charcoal);
+}
+
+.about-bg__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.about-bg__body {
+  font-size: var(--text-base);
+  color: var(--text-on-dark-muted);
+  line-height: 1.8;
+  margin-top: -1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.about-pillars {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-dark);
+}
+
+.about-pillar {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.about-pillar__top {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.about-pillar__years {
+  font-size: 1.85rem;
+  font-weight: 600;
+  color: var(--gold-primary);
+}
+
+.about-pillar__unit {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text-on-dark);
+}
+
+.about-pillar__detail {
+  font-size: var(--text-sm);
+  color: var(--text-on-dark-muted);
+  line-height: 1.7;
+}
+
+/* Values Grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.value-card {
+  height: 100%;
+  padding: 1.5rem;
+  background-color: var(--bg-ivory-card);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.value-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.value-card__icon {
+  color: var(--gold-on-light);
+  flex-shrink: 0;
+}
+
+.value-card__title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--text-on-light);
+}
+
+.value-card__desc {
+  font-size: var(--text-sm);
+  color: var(--text-on-light-muted);
+  line-height: 1.7;
+}
+
+/* About Bottom CTA */
+.about-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.about-cta__copy {
+  max-width: 44rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.about-cta__title {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  color: var(--text-on-dark);
+}
+
+.about-cta__desc {
+  font-size: var(--text-base);
+  color: var(--text-on-dark-muted);
+}
+
+.about-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .mission-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-bg__grid {
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 4rem;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-cta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
